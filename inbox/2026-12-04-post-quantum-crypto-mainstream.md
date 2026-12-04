@@ -27,66 +27,71 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 
 ## 🔥 今日重點 Top Highlights
 
-- **台股大漲 +1.92% 至 42,043.09，亞洲領漲全球** — 日經同步 +1.61%，美股僅持平；若你有台股曝險，今天是明顯的強勢日，值得檢視是否該部分獲利了結或續抱。[Markets]
-- **AMD 單日暴漲 +7.14% 至 $490.43，AI 大型股卻遭獲利了結**（Meta ▼2.91%、MSFT ▼1.98%、AMZN ▼1.41%）— 資金明顯輪動到半導體，關鍵訊號是 NVDA 是否跟進；建議查 AMD 催化劑（財報/AI 晶片消息）。[Watchlist]
-- **Tailscale v1.106 上線後量子金鑰交換，WireGuard 社群同步討論 PQ WireGuard / v2** — 若你維護 VPN 或 mesh 網路，這是本週最值得排入 review 的基礎設施變動。[Tailscale](https://tailscale.com/blog/pqc-key-exchange) · [WireGuard](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-- **Gemini API 支援「對話中途更新 system instructions 與 tools」且保留 context** — 對做 agent 動態行為的工程師是直接可用的新能力。[link](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
-- **12/12 雙12 將至：momo / PChome 相機與配件回饋可疊加至 8–10%**，且 12 月下旬光華清庫存議價空間最大 — 若有鏡頭/配件採購計畫，現在先把購物車放好、零點搶券。[Camera Deals]
+- **亞股重挫、美股持平**：台股加權指數大跌 2.57% 至 40,963.46，日經跌 2.70%，但 S&P 500 幾乎持平（+0.02%）——這是區域性賣壓而非全球風險事件，台股曝險部位今天會明顯拖累。
+- **PQC 遷移訊號明確**：Tailscale v1.106 正式出貨後量子金鑰交換，搭配新的 TLS scanner 驗證資料集——如果你在規劃 ML-KEM 遷移，這是本週最值得讀的兩篇。[Tailscale blog](https://tailscale.com/blog/pqc-key-exchange) · [HF paper](https://huggingface.co/papers/2612.05462)
+- **Gemini API 支援對話中更新 system instructions 與 tools**（保留 context）——對做 agent 的人來說是實質能力升級，動態行為更好設計。[Link](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
+- **AMD 單日 +7.14% 領漲 watchlist**，但 MSFT/META/AMZN 同步回落，NVDA 小跌——像是 AI 晶片內部輪動而非全面拋售；不過多個報價位（AMD $490、MSFT $467）與近期行情不符，**下單前務必先核對報價來源**。
+- **12 月檔期攻略**：雙 12（12/12）是 momo/PChome 全年第二波大檔，相機與潛水配件都適用；日本代購甜蜜點在 12 月上旬（聖誕後日本也漲）；潛水則因東北季風北海岸能見度差，正是送保養、買裝備的時機。
 
 ---
 
-- 💻 **Tech**: PQ 加密進入主流（Tailscale/WireGuard）、agent 基礎設施成熟化、177B 模型在 12GB 手機上跑、梯度噪聲 scaling law 被修正。
-- 🤖 **AI 公司動態**: Tesla–SpaceX 合併「接近成局」但未定案；Tesla Semi 面臨卡車對手夾擊；今日無 OpenAI/Anthropic 消息。
-- 🔵 **Google**: Gemini API 對話中途更新指令、Antigravity 進 Eclipse、Token 濫用偵測工具、MedGemma 2 開源、Ironwood TPU 上 MoE 訓練 8K 晶片實測。
-- 📈 **Markets**: 台股 +1.92% 領漲、日經 +1.61%、S&P 僅 +0.02% 高檔盤整，亞洲 risk-on。
-- 🏠 **台灣房市**: 量縮價穩、蛋黃區高總價撐盤；自住鎖定捷運 10 分鐘內含車位中小坪數，投資避開蛋白區預售追價。
-- 📊 **Watchlist**: AMD +7.14% 一枝獨秀，大型 AI 股回檔，半導體分歧（AVGO/ARM 小漲、NVDA 小跌）；估值欄位全 N/A 無法比基本面。
-- 🌍 **World News**: Nvidia 執行長赴參院聽證（AI 晶片走私中國）、俄羅斯猛攻基輔、敘利亞海軍司令死於胡塞攻擊、加拿大放棄 2030 氣候目標、衣索比亞挺 Abiy 轉任總統。
-- 📷 **Camera Deals**: 12 月通路攻略 — 雙12 主戰場 momo/PChome、光華年末議價、日本代購省 15–20% 但無台保固、二手換機潮撿漏上一代旗艦。
-- 🤿 **Dive Gear Deals**: 12 月東北角淡季議價空間大、墾丁/小琉球仍旺季需早訂；年底乾式/5mm 防寒衣出清正是入手時機，二手調節器務必送檢再下水。
-- ✈️ **Flight Tips**: 日本 12/20 前便宜 30–40%、歐洲為全年最便宜窗口（避開 12/20–1/2）、埃及經 IST/DOH 轉機最省、澳洲耶誕–新年需提前 5–6 個月。
-- 📚 **Learning — Finance**: VIX
+- 💻 **Tech**：PQC 進主流（Tailscale）、Gemini API 對話中更新指令、便宜訓練配方（FLUNG 8B、video diffusion <50 GPU hrs）、OpenAI 募資傳聞值得留意 vendor 風險。
+- 🤖 **AI 公司動態**：Tesla 中國下架 Enhanced Autopilot、英國 11 月掛牌 +37.5%、股價出現一年多未見的看多技術訊號；今日無 OpenAI/Anthropic 更新。
+- 🔵 **Google**：Gemini API 對話中更新、Antigravity 進 Eclipse、Agent token 濫用偵測器、MedGemma 2 開源、Ironwood TPU 上 MoE 訓練 8k 晶片實測。
+- 📈 **Markets**：台股 -2.57%、日經 -2.70%、S&P 500 持平——亞洲區域性賣壓，防禦性看待本地曝險。
+- 🏠 **台灣房市**：信用管制下量縮盤整，「蛋黃抗跌、蛋白修正」；自住可談 8–9 折，投資短炒空間幾乎消失，觀察央行理監事會鬆綁訊號。
+- 📊 **Watchlist**：AMD +7.14% 一枝獨秀，hyperscaler（MSFT/META/AMZN）回落，其餘混合持平；P/E、ROE、FCF 全為 N/A，今日僅有價格訊號。
+- 🌍 **World News**：俄核研究中心事故 5 死、Jensen Huang 赴參院作證 AI 晶片走私中國、Abby Choi 案前夫與公婆謀殺罪成、González 返委內瑞拉、全球億萬富翁人數與財富創新高（近 $20tn）。
+- 📷 **Camera Deals**：雙 12 先加購物車觀察一週；光華 12 月下旬現金議價空間最大；日本代購省 15–25% 但無台灣保固；二手面交必測霉斑與快門數。
+- 🤿 **Dive Gear**：12 月墾丁/小琉球淡季議價空間大、年度出清舊款；北海岸東北季風能見度差，正是買裝備與送保養的時機。
+- ✈️ **Flight Tips**：日本避開 12/28–1/3、歐洲聖誕市集挑 12 月上旬、埃及/澳洲走轉機（土耳其/卡達）通常最便宜、澳洲 12/15–1/5 最貴
 
 ---
 
 ## 💻 Tech
 
 ### 💻 Tech & AI
-> `2026-12-04 06:12:22`
+> `2026-12-04 19:36:29`
 
 #### Hacker News
-- [Redmond WA Police secretly implemented AI mass surveillance](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/) ⭐84
-- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) ⭐484
-- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) ⭐205
-- [Man Hooks Up His 1994 Jeep Cherokee to ChatGPT](https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding) ⭐107
-- [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium) ⭐107
-- [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/) ⭐474
-- [Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/) ⭐1
-- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) ⭐278
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) ⭐979
-- [7-OH-mitragynine: the "gas station heroin"](https://psychotechnology.substack.com/p/7-oh-mitragynine-the-gas-station) ⭐15
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) ⭐630
+- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) ⭐192
+- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) ⭐900
+- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) ⭐446
+- [Man hooks up his 1994 Jeep Cherokee to ChatGPT](https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding) ⭐231
+- [Plain Text Accounting](https://plaintextaccounting.org/) ⭐32
+- [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) ⭐241
+- [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot) ⭐105
+- [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude) ⭐176
+- [Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium) ⭐140
 
 #### HuggingFace
-- [Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction](https://huggingface.co/papers/2612.03183)
-- [Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329)
-- [Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models](https://huggingface.co/papers/2609.30719)
-- [Fast and Adaptive Visual Memory for Video and World Models](https://huggingface.co/papers/2612.04174)
-- [Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](https://huggingface.co/papers/2611.41874)
-- [What Survives Preregistered Testing in Multi-Agent Handoffs?](https://huggingface.co/papers/2612.04274)
+- [Towards Training Your Language Flow Model from Scratch](https://huggingface.co/papers/2612.06003)
+- [Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights](https://huggingface.co/papers/2612.04520)
+- [Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning](https://huggingface.co/papers/2611.40308)
+- [A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange](https://huggingface.co/papers/2612.05462)
+- [PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs](https://huggingface.co/papers/2612.05855)
+- [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://huggingface.co/papers/2611.38866)
 
 #### ArXiv
-
+- [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)
+- [Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)
+- [Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)
+- [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)
+- [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)
+- [Sphere Encoders for One-Step Text-to-Image Generation](http://arxiv.org/abs/2612.06311v1)
 
 ### 🤖 AI 公司動態 (OpenAI / Anthropic / Tesla)
-> `2026-12-04 06:12:27`
+> `2026-12-04 19:36:36`
 
 #### Tesla
-- [No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close](https://finance.yahoo.com/m/94a8eb50-85eb-371c-9804-cd3d481357e2/no-deal-yet%2C-but-a.html)
-- [SpaceX and Tesla Are Both Betting Big on This $100 Billion Business](https://finance.yahoo.com/technology/ai/articles/spacex-tesla-both-betting-big-211018020.html)
-- [Tesla's Truck Rivals Are Surging, Breaking Out While Semi Ramps Up](https://finance.yahoo.com/m/111aefee-7bc6-35b4-a42b-64ceb57b5a3b/tesla%27s-truck-rivals-are.html)
+- [Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)](https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html)
+- [Tesla Reportedly Removes Enhanced Autopilot Purchase Option From China Website](https://finance.yahoo.com/technology/articles/tesla-reportedly-removes-enhanced-autopilot-112350210.html)
+- [Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November](https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html)
+- [Tesla stock flashes a bullish signal investors haven't seen in over a year](https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-bullish-signal-111601129.html)
 
 ### 🔵 Google 動態
-> `2026-12-04 06:12:25`
+> `2026-12-04 19:36:33`
 
 #### Google AI Blog
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
@@ -110,36 +115,47 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 ## 📈 Finance
 
 ### 📈 Markets Overview
-> `2026-12-04 06:12:29`
+> `2026-12-04 19:36:39`
 
 #### Indices
 - S&P 500: 7,405.98 ▲0.02%
-- 台股加權: 42,043.09 ▲1.92%
-- 日經 225: 61,609.90 ▲1.61%
+- 台股加權: 40,963.46 ▼2.57%
+- 日經 225: 59,944.73 ▼2.70%
 
 ### 🏠 台灣房市
-> `2026-12-04 06:13:24`
+> `2026-12-04 19:37:36`
 
 #### AI 分析
-1. **整體趨勢**：2026年底台灣房市呈「量縮價穩、高總價撐盤」格局。央行選擇性信用管制與高利率環境壓抑交易量，但精華區高總價住宅仍有自住換屋與資產配置買盤進場，實價登錄115S3揭露多筆總價破億、單價逾45萬/㎡的住宅大樓成交，顯示蛋黃區價格具支撐、蛋白區則面臨修正壓力。
+## 台灣房市速報（2026-12-04）
 
-2. **值得注意地區/物件**：台北市大安、中正（公館/台大商圈）、南港經貿園區周邊租賃需求強勁，591掛牌以「近捷運、可租補、含車位」為主流訴求，反映租屋市場由小家庭與園區就業人口撐盤；實價登錄高總價物件集中於大樓產品（單價27–46萬/㎡），大坪數換屋型產品去化較慢但議價空間有限。淡水新市鎮則以低總價、可補助物件吸引首購與租屋族。
+**1. 整體趨勢**
+央行選擇性信用管制持續發酵，投資買盤退場，市場以自住剛需為主軸，成交量低檔盤整、價格呈「蛋黃抗跌、蛋白修正」格局。高總價產品靠稀缺地段與品牌建商撐盤，但議價空間明顯擴大。
 
-3. **自住建議**：優先鎖定捷運站步行10分鐘內、屋齡較新且含車位的中小坪數產品，善用租金補貼與公證租約保障；蛋黃區可趁量縮期議價，但勿追高單價逾45萬/㎡的小宅。蛋白區（如淡水）適合預算有限首購，須留意通勤與未來轉手流動性。
+**2. 值得注意的訊號**
+- **高總價仍見成交**：115Q3 實價揭露多筆 5,700 萬～2.96 億住宅大樓交易，單價 27～46 萬/㎡（約 8～15 萬/坪換算區間帶），顯示蛋黃區大坪數、精華地段仍有自住換屋與資產配置買盤進場，並非全面凍結。
+- **租賃市場熱度不減**：591 掛牌以台北市中山、中正、信義、文山等捷運沿線小宅/挑高產品為主，租屋需求強勁，反映「先租後買」與高房價下的居住替代效應。
+- **蛋白區讓利明顯**：台中北屯、新北新店等重劃區新案以「面公園永久視野、三房平車」為訴求搶客，供給量大區域議價空間最大。
 
-4. **投資建議**：短期不宜槓桿進場，高總價大樓雖有成交但去化期長、持有成本高；可關注南港軟體園區、公館台大商圈周邊的租賃型中小坪數物件，以穩定租金報酬為核心，避免追價蛋白區預售案。
+**3. 對自住者建議**
+- 蛋黃區捷運宅、屋齡新、管理佳者仍可進場，但務必以實價登錄近半年成交為錨點，議價從 8～9 折起談；避開單一重劃區供給過剩、點燈率低的物件。
+- 優先鎖定「租賃需求強」的區位（中山、中正、信義捷運沿線），未來轉手與出租都有撐。
 
-5. **風險提醒**：信用管制與利率走向仍是最大變數，實價登錄高價成交多為個案，不宜視為全面復甦訊號；租賃市場供給增加（591大量「可租補、免服務費」物件）可能壓縮投報率，投資前應精算空置期與管理成本。
+**4. 對投資者建議**
+- 短線炒作空間已幾乎消失，信用管制下槓桿成本高，不建議追高；若布局，聚焦蛋黃區高總價稀缺產品長期持有，或改以租金收益率（台北小宅約 2～2.5%）為核心評估。
+- 密切觀察央行理監事會與選擇性信用管制是否鬆綁，作為進場時機訊號。
+
+**5. 風險提醒**
+高總價成交樣本仍屬個案，不宜過度解讀為市場回溫；蛋白區餘屋與建商讓利壓力將在未來 1～2 季持續，價格修正風險集中於供給量大之重劃區。
 
 #### 591 最新
-- [台北市大安區羅斯福路三段近公館站｜住辦皆宜｜個人工作室｜小資族首選](https://rent.591.com.tw/rent-detail-22363122.html)
-- [台北市萬華區開封街二段❤️北門站｜全新裝潢首住｜可租補需公證｜車位另租](https://rent.591.com.tw/rent-detail-22343529.html)
-- [台北市大安區敦化南路二段81巷巷北市安和路安和國中小旁，8樓景觀極佳露台3房2廳](https://rent.591.com.tw/rent-detail-22454935.html)
-- [台北市南港區經貿二路235巷近南港軟體園區站｜家庭首選｜可稅補籍｜可寵｜含平車](https://rent.591.com.tw/rent-detail-22328112.html)
-- [台北市北投區溫泉路68巷近薇閣中學|溫泉社區|小家庭首選|主臥新床墊](https://rent.591.com.tw/rent-detail-22325210.html)
-- [台北市中正區羅斯福路四段24巷公館站2分鐘｜公館台大商圈｜高樓層棟距寬｜含水含網路](https://rent.591.com.tw/rent-detail-22309012.html)
-- [台北市大安區樂利路28巷❤️六張犁站｜寬敞4房有窗｜雙陽台採光佳｜家庭合租首選](https://rent.591.com.tw/rent-detail-22308988.html)
-- [新北市淡水區義山路一段401巷新市鎮/家庭首選/新屋漂亮兩房/可補助免服務費](https://rent.591.com.tw/rent-detail-22291826.html)
+- [台北市中山區八德路二段光華商圈，溫馨裝潢，機能強，挑高可站，優質社區](https://rent.591.com.tw/rent-detail-22454517.html)
+- [台北市中正區師大路台電大樓，貓咪友善，鬧中取靜，屋齡新，優質住宅](https://rent.591.com.tw/rent-detail-22440840.html)
+- [台中市北屯區環太東路若棠專任｜心之所向前棟【面心之谷永久視野】🌲三房平車](https://sale.591.com.tw/sale-detail-21372439.html)
+- [台北市中山區五常街榮星花園，公園綠茵，機能強，採光佳，優質住宅](https://rent.591.com.tw/rent-detail-22408728.html)
+- [台北市中山區長春路松江南京，挑高4米5，鬧中取靜，機能強，近捷運，優質住宅](https://rent.591.com.tw/rent-detail-22403392.html)
+- [新北市新店區中興路一段新店區公所春池吉品景觀宅-中信鉑曜林大展](https://sale.591.com.tw/sale-detail-21372437.html)
+- [台北市信義區永吉路120巷市府商圈，機能強，採光佳，鬧中取靜，優質住宅](https://rent.591.com.tw/rent-detail-22408732.html)
+- [台北市文山區羅斯福路六段景美商圈，全新首租，傢俱彈性，機能強，採光佳，近捷運](https://rent.591.com.tw/rent-detail-22454531.html)
 
 #### 實價登錄 (115S3) 近期成交
 | 地址 | 類型 | 面積 | 總價 | 單價 |
@@ -151,7 +167,7 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 |  | 住宅大樓(11層含以上有電梯) | 144.7㎡ | 5700萬 | 456525元/㎡ |
 
 ### 📊 Watchlist
-> `2026-12-04 06:12:56`
+> `2026-12-04 19:37:08`
 
 ##### NVIDIA (NVDA)
 | Metric | Value |
@@ -171,8 +187,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [Snowflake Just Reported. Here's the Metric That Matters More Than Revenue.](https://finance.yahoo.com/markets/stocks/articles/snowflake-just-reported-heres-metric-220202446.html) — Motley Fool
-- [Ready to Retire in 2027? 3 Signs You're All Set](https://finance.yahoo.com/markets/articles/ready-retire-2027-3-signs-220201599.html) — Motley Fool
+- [Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html) — Yahoo Finance
+- [Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street](https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html) — GuruFocus.com
+- [Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks](https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html) — Investor's Business Daily
 
 ##### AMD (AMD)
 | Metric | Value |
@@ -192,8 +209,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings](https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html) — TipRanks
-- [Wall Street ends mixed after US senators grill Nvidia CEO](https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html) — Reuters
+- [Social Buzz: Wallstreetbets Stocks Down Pre-Bell Friday; AMD, Nebius to Open Lower](https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-down-113524441.html) — MT Newswires
+- [Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html) — Yahoo Finance
+- [Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street](https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html) — GuruFocus.com
 
 ##### Microsoft (MSFT)
 | Metric | Value |
@@ -213,9 +231,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings](https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html) — Investor's Business Daily
-- [This iShares ETF Packs Five Factors Into One Fund for 0.08% a Year, or $8 on $10,000](https://finance.yahoo.com/markets/stocks/articles/ishares-etf-packs-five-factors-213313602.html) — 24/7 Wall St.
-- [5 Best Dow Jones Stocks To Buy Right Now](https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html) — Insider Monkey
+- [Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html) — Yahoo Finance
+- [‘Water or power might be next’: Doomsday preppers finalize plans as outages worsen — Generac CEO warns ‘plan ahead’](https://finance.yahoo.com/markets/articles/water-power-might-next-doomsday-111500701.html) — Moneywise
+- [Own Microsoft? Falls This Deep Usually End Within Months](https://finance.yahoo.com/markets/stocks/articles/own-microsoft-falls-deep-usually-110246932.html) — Trefis
 
 ##### Google (GOOGL)
 | Metric | Value |
@@ -235,9 +253,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings](https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html) — Investor's Business Daily
-- [Blackstone, Sequoia Looking to Lead Waymo Tender at $140B Price Tag](https://finance.yahoo.com/technology/articles/blackstone-sequoia-looking-lead-waymo-214602511.html) — Benzinga Private Markets
-- [Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings](https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html) — TipRanks
+- [Palo Alto Up 31% In 6 Days. Too Late?](https://finance.yahoo.com/markets/stocks/articles/palo-alto-31-6-days-111524954.html) — Trefis
+- [3 Canadian AI Stocks To Own In December 2026](https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html) — Simply Wall St.
+- ['Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens](https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html) — Yahoo Finance
 
 ##### Amazon (AMZN)
 | Metric | Value |
@@ -257,9 +275,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [3M, Amazon Web Services Collaborate to to Accelerate AI Transformation](https://finance.yahoo.com/technology/ai/articles/3m-amazon-services-collaborate-accelerate-220024642.html) — MT Newswires
-- [Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings](https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html) — Investor's Business Daily
-- [5 Best Dow Jones Stocks To Buy Right Now](https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html) — Insider Monkey
+- [From Amazon's Early Days to Building Brands in America](https://finance.yahoo.com/small-business/articles/amazons-early-days-building-brands-110000577.html) — ACCESS Newswire
+- [Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms](https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html) — Stocktwits
+- ['Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens](https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html) — Yahoo Finance
 
 ##### Meta (META)
 | Metric | Value |
@@ -279,9 +297,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost](https://finance.yahoo.com/markets/stocks/articles/coreweave-4-3b-loan-offering-215828305.html) — Stocktwits
-- [Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings](https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html) — TipRanks
-- [Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings](https://finance.yahoo.com/markets/stocks/articles/market-sell-off-2-consumer-205002189.html) — Motley Fool
+- [Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning](https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-goldman-scotiabank-101154050.html) — Stocktwits
+- [Zelestra secures $754m financing for three Texas solar projects](https://finance.yahoo.com/news/zelestra-secures-754m-financing-three-081522516.html) — Power Technology
+- [The “Bank of Nvidia” Is Closing Its Windows. CoreWeave Leans on a $6.3 Billion Backstop](https://finance.yahoo.com/markets/stocks/articles/bank-nvidia-closing-windows-coreweave-041946709.html) — TIKR
 
 ##### Broadcom (AVGO)
 | Metric | Value |
@@ -301,8 +319,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings](https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html) — TipRanks
-- [Want Nvidia Without the Drama? Consider Broadcom.](https://finance.yahoo.com/m/7da1d1c3-ea24-3f6d-ac88-78256d79b343/want-nvidia-without-the.html) — Barrons.com
+- [Fubon Securities Adjusts Price Target on Broadcom to $450 From $600](https://finance.yahoo.com/markets/stocks/articles/fubon-securities-adjusts-price-target-112113110.html) — MT Newswires
+- [Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion](https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-105300115.html) — 24/7 Wall St.
+- [Global AI chip stocks fall on report OpenAI revenue missed internal target](https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html) — Investing.com
 
 ##### Arm Holdings (ARM)
 | Metric | Value |
@@ -322,9 +341,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
+- [3 AI Stocks With Revenue Growth Over 14%](https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html) — Simply Wall St.
 - [Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain](https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html) — Investing.com
 - [Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%](https://finance.yahoo.com/markets/stocks/articles/marvell-rallies-6-chip-stocks-165311153.html) — 24/7 Wall St.
-- [ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?](https://finance.yahoo.com/markets/stocks/articles/arms-annualized-contract-value-hits-165200912.html) — Zacks
 
 ##### Palantir (PLTR)
 | Metric | Value |
@@ -344,9 +363,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.](https://finance.yahoo.com/m/77e8ff80-8919-3845-a517-d443bc156f91/palantir-stock-monitors.html) — Investor's Business Daily
-- [C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast](https://finance.yahoo.com/markets/stocks/articles/c3-ai-stock-plunges-19-183829654.html) — 24/7 Wall St.
-- [Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%](https://finance.yahoo.com/technology/ai/articles/ondas-gains-5-unveils-palantir-175102889.html) — 24/7 Wall St.
+- [Surf Air Mobility Provides Commercial Progress Update and Highlights SurfOS Efficiencies For On Demand and Airline Businesses](https://finance.yahoo.com/technology/articles/surf-air-mobility-provides-commercial-113000600.html) — Business Wire
+- [Is Palantir Still a Millionaire-Maker Stock?](https://finance.yahoo.com/markets/stocks/articles/palantir-still-millionaire-maker-stock-105302858.html) — Motley Fool
+- [Palantir Technologies Insider Sold Shares Worth $20,182,937, According to a Recent SEC Filing](https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-insider-sold-shares-093655136.html) — MT Newswires
 
 ##### Super Micro (SMCI)
 | Metric | Value |
@@ -366,9 +385,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [Supermicro Shares Dip After Scott Letter](https://finance.yahoo.com/m/59283694-c090-3cf6-b9b3-4659437ef840/supermicro-shares-dip-after.html) — Barrons.com
-- [Salesforce Q3 Earnings Beat on Strong Sales & Investment Gains](https://finance.yahoo.com/markets/stocks/articles/salesforce-q3-earnings-beat-strong-154400575.html) — Zacks
-- [Scott Demands Nvidia Retain Partner Communications Records](https://finance.yahoo.com/m/e517647f-ef9d-3236-951f-685a1b35ce80/scott-demands-nvidia-retain.html) — Barrons.com
+- [Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro?](https://finance.yahoo.com/markets/stocks/articles/bloom-energy-rose-38-fold-111317104.html) — Trefis
+- [“The Entire AI Bubble Rests on Nvidia” Selling $670 Billion of GPUs Next Year, Warns Ed Zitron](https://finance.yahoo.com/technology/ai/articles/entire-ai-bubble-rests-nvidia-042732244.html) — TIKR
+- [5 Best Growth Stocks to Buy Under $25](https://finance.yahoo.com/markets/stocks/articles/5-best-growth-stocks-buy-033904540.html) — Insider Monkey
 
 ##### Tesla (TSLA)
 | Metric | Value |
@@ -388,8 +407,9 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
-- [No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close](https://finance.yahoo.com/m/94a8eb50-85eb-371c-9804-cd3d481357e2/no-deal-yet%2C-but-a.html) — Barrons.com
-- [SpaceX and Tesla Are Both Betting Big on This $100 Billion Business](https://finance.yahoo.com/technology/ai/articles/spacex-tesla-both-betting-big-211018020.html) — Motley Fool
+- [Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)](https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html) — GuruFocus.com
+- [Tesla Reportedly Removes Enhanced Autopilot Purchase Option From China Website](https://finance.yahoo.com/technology/articles/tesla-reportedly-removes-enhanced-autopilot-112350210.html) — MT Newswires
+- [Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November](https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html) — MT Newswires
 
 ##### Vanguard S&P 500 ETF (VOO)
 | Metric | Value |
@@ -409,241 +429,247 @@ sections: ["tech_ai", "tech_ai_companies", "tech_google", "finance_markets", "fi
 | Div. Yield | — |
 
 **Recent News:**
+- [If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years](https://finance.yahoo.com/markets/stocks/articles/were-30s-id-buy-1-101002196.html) — Motley Fool
+- [Can Vanguard's Value ETF Crush VOO and VUG Again in 2027?](https://finance.yahoo.com/markets/stocks/articles/vanguards-value-etf-crush-voo-235524717.html) — Motley Fool
 - [23/5 Trading is here. I need a nap.](https://finance.yahoo.com/markets/options/articles/23-5-trading-nap-211829204.html) — etf.com
-- [Want $500 a Month From VOO? Here's the Math](https://finance.yahoo.com/markets/stocks/articles/want-500-month-voo-heres-161735455.html) — Motley Fool
-- [Warren Buffett Favored Vanguard’s S&P 500 Strategy: How Investors Can Replicate It With VOO](https://finance.yahoo.com/markets/stocks/articles/warren-buffett-favored-vanguard-p-143007728.html) — Benzinga
 
 ## 🌍 News
 
 ### 🌍 World News
-> `2026-12-04 06:13:26`
+> `2026-12-04 19:37:38`
 
+- [Five dead in serious incident at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
 - [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
-- [Tech companies issue urgent call for advanced security over AI threat](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
+- [Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder](https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss)
+- [BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
+- [Exiled opposition leader Edmundo González returns to Venezuela](https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss)
 - [Carney abandons 2030 climate target as his major projects bill advances](https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss)
-- [Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack](https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss)
-- [Ethiopia backs plans for Prime Minister Abiy to become president](https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss)
-- [Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv](https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss)
-- [China seeks to regulate relationships between humans and robots](https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss)
-- ['Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'](https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss)
+- [Number of billionaires hits record high, banking giant says](https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss)
+- [Young Africans increasingly keen to study and work in China, report shows](https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss)
 
 ## ✈️ Savings
 
 ### 📷 Camera Deals
-> `2026-12-04 06:13:35`
+> `2026-12-04 19:37:48`
 
 #### AI Tips
 # 📷 2026年12月4日 攝影顧問日報
 
-## 【購買優惠】台灣買相機裝備最佳管道
+## 【購買優惠】台灣相機器材採購指南
 
-**各通路優劣分析（2026年12月現況）：**
+#### 各通路優劣分析
 
 | 通路 | 適合買什麼 | 注意事項 |
 |------|-----------|---------|
-| **PChome 24h** | 公司貨機身、鏡頭、記憶卡 | 常有「刷卡回饋+折價券」疊加，12月檔期回饋可達8-10%；退貨乾脆 |
-| **momo** | 配件、腳架、燈具、入門機 | 雙12（12/12）是全年第二大檔，比價後常比PChome便宜3-5% |
-| **光華商場** | 二手鏡頭、水貨、議價空間大 | 現金價可殺；找有店保的店家（如相機街老店），當場測焦、測快門數 |
-| **日本代購** | 日系鏡頭（Sigma/Tamron）、富士機身 | 日圓匯率+免稅約省15-20%，但**無台灣保固**；12月日本年末特賣多 |
-| **二手（旋轉拍賣/DCView）** | 高階機身、定焦鏡 | 面交必測：快門數、感光元件壞點、鏡頭霉斑（用手電筒側照） |
+| **PChome 24h** | 公司貨機身/鏡頭、記憶卡、配件 | 常有「儲值金回饋」，比價後下單；退貨乾脆 |
+| **momo** | 促銷組合、平輸品 | 雙12檔期折扣深，但注意「平輸 vs 公司貨」保固差異 |
+| **光華商場** | 議價空間大、二手鏡頭、當場試機 | 找有店面的老店（如相機街），現金價可再殺 3–5% |
+| **日本代購** | 日系鏡頭、富士/索尼機身 | 匯率好時省 15–25%，但**無台灣保固**、維修寄回麻煩 |
+| **二手（旋轉拍賣/DCView）** | 鏡頭、腳架、閃燈 | 面交必測：對焦、光圈葉片、霉斑（手電筒照）、快門數 |
 
-**12月檔期實戰建議：**
-- **12/12 雙12**：momo、PChome 主戰場，鎖定「購物車先放好、零點搶券」。
-- **年末出清**：光華店家12月下旬清庫存，議價空間最大，適合買展示機/前代機。
-- **日本代購**：12月中前下單，避開聖誕物流塞車；記得算進關稅（超過2萬台幣可能課稅）。
-- **二手撿漏**：年底換機潮，二手市場供給多、價格鬆動，是買「上一代旗艦」的好時機。
+#### 🎯 12月檔期攻略
+- **雙12（12/12）**：momo、PChome 全年第二波大檔，機身+鏡頭組合常下殺，**先加購物車觀察一週價格**再出手。
+- **週年慶尾聲**：百貨公司相機專櫃（法雅客、集雅社）滿千送百，適合買公司貨機身。
+- **年末出清**：光華店家衝年度業績，12月下旬議價空間最大，**帶現金**談。
+- **日本代購**：年底日幣常偏弱，但注意聖誕後日本也漲價，**12月上旬**是相對甜蜜點。
 
-⚠️ 提醒：公司貨 vs 水貨價差大時，先確認**維修據點**與**保固
+> 💡 **顧問提醒**：買平輸前先確認「台灣是否有維修據點」，鏡頭維修費可能吃掉價差。
+
+---
+
+## 【今日攝影技巧】善用「負空間」讓主體呼吸
+
+**技巧：負空間構圖（
 
 #### r/photomarket
 _No posts today_
 
 ### 🤿 Dive Gear Deals
-> `2026-12-04 06:13:39`
+> `2026-12-04 19:37:52`
 
 #### AI Tips
-# 台灣潛水裝備購買 & 12月實用指南
+# 台灣潛水裝備購買指南（2026年12月）
 
 ## 購買優惠
 
-**實體店（依地區）**
-- **台北**：潛水人（Diving Pro）、海人潛水、BlueTrend 藍色趨勢 — 可試穿、當場比價
-- **台中**：海洋潛水、潛水堡
-- **高雄**：大西洋潛水、海世界 — 南部價格通常略優
-- **墾丁**：潛水店密集，適合搭配潛旅順便採購，但旺季議價空間小
+**實體店（北台灣）**
+- **潛水貨倉（Diving Warehouse）**：台北市區，代理多個國際品牌（Scubapro、Mares、Aqua Lung），常有組合優惠，適合一次購足。
+- **海人潛水**：新北、桃園均有據點，教練群專業，購買裝備可搭配課程折扣。
+- **藍鯨潛水**：台中老字號，維修服務口碑好，適合購買後長期保養。
 
-**線上 / 社團**
-- **Facebook 社團**：「台灣潛水裝備買賣交換」、「潛水二手裝備交流」— 12月常有年終出清，二手調節器/BCD 議價空間大（注意：調節器二手務必送保養廠檢測再下水）
-- **蝦皮/露天**：適合買配件（蛙鞋帶、O-ring、防水袋），主裝備建議實體店買以保留保固
-- **品牌官網**：Cressi、Mares、Scubapro 年底常有聖誕/年終折扣
+**線上通路**
+- **PChome 24h / momo**：適合買配件（蛙鞋袋、防水盒、防霧劑），比價方便、到貨快。
+- **蝦皮商城**：找有實體店的賣家（如上述店家開的賣場），避免來路不明的平行輸入品。
+- **Facebook 社團**：「台灣潛水二手裝備交流」、「潛水裝備買賣」— 12月常有潛水員出清換年度新裝備，二手調節器、BCD 可撿便宜，但**務必要求看保養紀錄、當面測試**。
 
-**12月時機提示**
-- 12月是**台灣東北角淡季**（東北季風、水溫降至 22–24°C），店家較有空議價、二手釋出多
-- **墾丁/小琉球**仍是旺季（水溫 25–26°C），12月–春節前是南部潛旅熱門檔期，裝備租借與課程要提早預約
-- 年底是**換季出清**：乾式防寒衣、5mm 濕式防寒衣折扣多，正是入手時機
-- 注意：12月買裝備別急著「聖誕特價」衝動
+**12月季節提示**
+- 12月是**墾丁、小琉球潛季淡季**，店家衝年度業績，議價空間大；也是**年度出清舊款**的時機（新款通常春季到貨）。
+- 年底週年慶／雙12檔期，線上配件折扣多。
+- 注意：東北季風期間**北海岸、東北角能見度差、浪大**，多數人轉往墾丁、小琉球或室內潛水池練習——正好是添購裝備、送保養的時機。
+
+## 裝備建議
+
+**調節
 
 #### r/scuba
 _No posts today_
 
 ### ✈️ Flight Tips
-> `2026-12-04 06:13:31`
+> `2026-12-04 19:37:44`
 
 #### AI Flight Tips — December
-# December Flight Deals from Taiwan (TPE/TSA) — Quick Playbook
+# December Flight Deals from Taiwan (TPE/TSA) — Quick Reference
 
 **Japan (Tokyo/Osaka/Sapporo)**
-- Peak season (year-end holidays, ski season for Sapporo); fares spike Dec 20–Jan 3. Book 8–12 weeks out for early-Dec travel, 4–6 months for Christmas/NY.
-- Cheapest: LCCs — Peach, Tigerair Taiwan, Scoot via TPE; fly into NRT/KIX and take rail. Watch Peach's "Taiwan–Japan" flash sales and Scoot Tuesday promos.
-- Tip: Early December (before Dec 20) is 30–40% cheaper than holiday week; midweek Tue–Thu departures.
+- Peak: late Dec (Christmas–New Year) is Japan's busiest inbound season; early-mid Dec is shoulder. Book 6–10 weeks out for early Dec, 10–14 weeks for holiday week.
+- Cheapest: LCCs — Peach, Tigerair Taiwan, Scoot via TPE; fly into Osaka (KIX) or Tokyo (NRT) midweek. Sapporo via CTS is pricier — consider flying to Tokyo then a domestic LCC hop.
+- Watch: Peach/Tigerair Taiwan "early bird" fares and year-end sales; avoid Dec 28–Jan 3 unless necessary.
 
 **Thailand (Bangkok/Chiang Mai)**
-- Peak (cool, dry high season); Chiang Mai also peak for NY. Book 6–10 weeks ahead; holiday week 3–4 months.
-- Cheapest: Thai Lion Air, Nok Air, and Vietjet/Thai Vietjet via TPE; direct LCCs beat full-service by wide margins.
-- Watch Vietjet's 0đ/99฿ promos and AirAsia Free Seat sales (usually quarterly).
+- Peak: Dec is high season (cool, dry) — Bangkok busy but manageable; Chiang Mai peaks around Christmas/New Year. Book 6–8 weeks ahead.
+- Cheapest: Thai Lion Air, Nok Air, or Vietjet via TPE; direct TPE–BKK on LCCs (Thai Vietjet, Scoot) often cheapest midweek.
+- Watch: Vietjet/Thai AirAsia flash sales; Chiang Mai fares spike Dec 20–Jan 2 — book early or shift to early Dec.
 
 **Europe (any major city)**
-- Off-peak (low season) — cheapest Europe window of the year outside Christmas markets. Book 10–16 weeks ahead; Christmas-market trips 4–5 months.
-- Cheapest: China Airlines/EVA Air direct to AMS/FRA/LHR, or one-stop via HKG/ICN on Cathay/Korean for less. Watch EVA and China Airlines "early bird" Europe fares.
-- Tip: Avoid Dec 20–Jan 2; fly into secondary hubs (MXP, BCN) and rail onward.
+- Off-peak: December is low season except Christmas markets (early-mid Dec) and holiday travel (Dec 20–Jan 2). Book 8–12 weeks out; holiday dates 12+ weeks.
+- Cheapest: China Airlines/EVA Air direct to major hubs, or one-stop via Hong Kong/Istanbul (Turkish) / Middle East carriers for lowest fares. Compare TPE–LHR/CDG/FRA.
+- Watch: EVA/China Airlines winter promos and Turkish Airlines early-bird; book Christmas-market trips for early Dec to dodge peak pricing.
 
 **USA (West/East Coast)**
-- Off-peak except Dec 18–Jan 3 holiday peak. Book 8–14 weeks ahead; holiday travel 4–6 months.
-- Cheapest: EVA/China Airlines direct TPE–LAX/SFO/SEA/ONT; for East Coast, one-stop via ICN (Korean) or HKG often undercuts.
-- Watch EVA Air's "Hello Kitty" route sales and China Airlines anniversary promos; set Google Flights alerts for LAX/ONT.
+- Peak: Dec 15–Jan 2 is peak (holiday). Early Dec is shoulder. Book 8–12 weeks ahead; holiday travel 12–16 weeks.
+- Cheapest: Direct TPE–LAX/SFO/SEA on EVA/China Airlines/Starlux; East Coast via one-stop (Seoul/Tokyo) on Korean/ANA can undercut. Midweek departures cheapest.
+- Watch: Starlux and EVA year-end sales; set alerts for TPE–LAX/SFO — fares swing widely in December.
 
 **Egypt (Cairo)**
-- Peak (cool high season, Nile cruises). Book 10–14 weeks ahead; holiday week 4–5 months.
-- Cheapest: one-stop via IST (Turkish), DOH (Qatar), or DXB (Emirates); no direct TPE–CAI. Turkish often cheapest.
-- Tip: Avoid Christmas/NY; late Dec still warm. Watch Qatar/Turkish stopover deals.
+- Peak: Dec is high season (mild weather) — book 8–10 weeks out; Christmas/New Year 12+ weeks.
+- Cheapest: One-stop via Istanbul (Turkish), Dubai (Emirates), or Doha (Qatar) — usually cheapest and most reliable; no direct TPE–CAI.
+- Watch: Turkish/Qatar seasonal promos; avoid Dec 20–Jan 2 for best fares, or book now for holiday dates.
 
 **Australia (Sydney/Melbourne)**
-- Peak (southern summer, school holidays). Book 10–16 weeks ahead; Christmas–NY 5–6 months.
-- Cheapest: China Airlines/EVA direct TPE–SYD/BNE/MEL; Scoot/Vietjet one-stop via SIN/SGN for less.
-- Watch China Airlines "Southern Hemisphere" sales and Scoot's via-Singapore fares; book early-Dec (pre-Dec 15) for savings.
-
-**Cross-cutting tips:** Set Google Flights + Skyscanner alerts now; Tue
+- Peak: Dec is peak (summer holidays + Christmas) — book 10–14 weeks ahead; fares highest Dec 15–Jan 5.
+- Cheapest: China Airlines/EVA direct TPE–SYD/MEL
 
 ## 📚 Learning
 
 ### 📚 Learning — Finance
-> `2026-12-04 06:13:41`
+> `2026-12-04 19:37:54`
 
-#### 📚 Today's Concept: The VIX (Fear Index)
+#### 📚 Today's Concept: Debt-to-Equity Ratio
 
-What it is: The VIX is a real-time index, calculated from S&P 500 option prices, that estimates how much volatility the market expects over the next 30 days. It's often called the "fear index" because it spikes when investors are anxious and pay up for downside protection.
+What it is: The Debt-to-Equity (D/E) ratio measures how much a company relies on borrowed money versus shareholder money to finance its assets. You calculate it by dividing total liabilities by total shareholders' equity.
 
-Why it matters: It tells you whether options are cheap or expensive right now, so you can time hedges and gauge market stress. A rising VIX warns that expected turbulence is increasing, even if prices haven't moved much yet.
+Why it matters: It tells you how leveraged a company is, which directly affects its risk profile—high debt means fixed interest payments that can crush earnings during downturns. As an investor, you use it to compare capital structures across companies in the same industry and spot balance sheet fragility before it becomes a problem.
 
-Example: Suppose the VIX is at 14, implying the market expects roughly a 14% annualized move, or about 4% over 30 days (14 ÷ √12). If a shock hits and the VIX jumps to 35, expected 30-day volatility is now about 10%, and put options that cost $2 yesterday might cost $6 today.
+Example: Suppose Company X has $500 million in total liabilities and $250 million in shareholders' equity. D/E = 500 / 250 = 2.0. That means for every $1 of equity, the company carries $2 of debt. If a competitor has a D/E of 0.5, Company X is four times more leveraged and far more sensitive to rising interest rates.
 
-Rule of thumb: Treat a VIX below 15 as complacency (cheap hedges, but don't assume calm lasts) and above 30 as panic (hedges are expensive, and contrarian opportunities often appear). Never buy options purely because the VIX is low without checking the actual premium.
+Rule of thumb: Compare D/E only within the same industry (banks and utilities run high D/E by design), and treat a ratio above 2.0 as a warning sign unless the business has stable, predictable cash flows.
 
 ### 🧩 LeetCode Blind 100
-> `2026-12-04 06:13:43`
+> `2026-12-04 19:37:58`
 
-#### 🧩 Blind 100 — 141. Linked List Cycle [Linked List]
-**連結:** https://leetcode.com/problems/linked-list-cycle/
-> 📅 **Today's Daily Challenge:** #1309 Sort Items by Groups Respecting Dependencies [Hard] — Tags: Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph — https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
+#### 🧩 Blind 100 — 226. Invert Binary Tree [Trees]
+**連結:** https://leetcode.com/problems/invert-binary-tree/
+> 📅 **Today's Daily Challenge:** #4264 First Matching Character From Both Ends [Easy] — Tags: Two Pointers, String — https://leetcode.com/problems/first-matching-character-from-both-ends/
 
-# 141. Linked List Cycle
+## 226. Invert Binary Tree
 
-**Problem Type:** Linked List / Two Pointers (Floyd's Cycle Detection)
+**Problem Type:** Binary Tree DFS / Recursion (structural transformation)
 
-**Key Insight:** If a cycle exists, a fast pointer (2 steps) will eventually lap a slow pointer (1 step) inside the cycle. If no cycle, fast hits `None` first.
+**Key Insight:** Inverting a tree = swap each node's left and right children, recursively. Every node gets the same treatment, so a single recursive rule covers the whole tree.
 
 **Approach:**
-1. Initialize `slow = head`, `fast = head`.
-2. Loop while `fast and fast.next`.
-3. Advance `slow` by 1, `fast` by 2.
-4. If `slow == fast`, return `True`.
-5. If loop exits, return `False`.
+1. Base case: if `root is None`, return `None`.
+2. Swap `root.left` and `root.right`.
+3. Recurse into both children (order doesn't matter).
+4. Return `root`.
 
 **Python3 Solution:**
 ```python
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+
 class Solution:
-    def hasCycle(self, head: Optional[ListNode]) -> bool:
-        slow = fast = head
-        while fast and fast.next:
-            slow = slow.next
-            fast = fast.next.next
-            if slow is fast:
-                return True
-        return False
+    def invertTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:
+        if not root:
+            return None
+        root.left, root.right = self.invertTree(root.right), self.invertTree(root.left)
+        return root
 ```
 
-**Complexity:** Time O(n) | Space O(1)
+**Complexity:** Time O(n) | Space O(h) — recursion stack, h = tree height (O(n) worst case skewed, O(log n) balanced).
 
-**Blind 100 Note:** Canonical Floyd's tortoise-and-hare problem. Teaches O(1)-space cycle detection — the same trick powers "Find Duplicate Number" (LC 287) and "Middle of Linked List" (LC 876). Follow-ups to practice: LC 142 (find cycle start), LC 287, LC 876.
+**Blind 100 Note:** Canonical "warm-up" tree recursion problem — it teaches the *swap-then-recurse* template that generalizes to Symmetric Tree, Same Tree, and Mirror problems. It's on the list because it's the simplest possible demonstration of "apply the same operation at every node." Practice next: **101. Symmetric Tree**, **100. Same Tree**, **617. Merge Two Binary Trees**.
 
 **Contest Tips:**
-- **Check `fast and fast.next`** — order matters; `fast.next.next` will crash if `fast.next` is `None`.
-- Use `is` not `==` for node identity (faster, semantically correct).
-- Edge cases: empty list, single node, single node with self-loop — all handled by the loop guard.
-- If asked for cycle *start* (LC 142): after meeting, reset one pointer to `head`, advance both by 1 until they meet.
-- Don't use a `set` of visited nodes unless asked — it's O(n) space and slower; Floyd's is the expected answer.
+- **Iterative fallback** (avoids recursion limit on deep trees, and is a common follow-up): use a stack — `stack=[root]`, pop, swap children, push non-null children.
+- **BFS variant** with `deque` works identically; pick whichever you can type fastest.
+- **Common mistake:** swapping *after* recursing into the original children (still correct here, but be careful in variants where order matters — e.g., mirror checks).
+- **Edge cases:** empty tree → return `None`; single node → swap is a no-op, still return it.
+- **Python trick:** the tuple-swap `root.left, root.right = root.right, root.left` is atomic and clean — but when recursing, evaluate the recursive calls *before* the swap (as shown) to avoid operating on already-inverted subtrees.
 
 ### 📷 Learning — Photography
-> `2026-12-04 06:13:47`
+> `2026-12-04 19:38:03`
 
-#### 📷 Today's Concept: Color — Warm vs Cool Color Temperature Mood
+#### 📷 Today's Concept: Exposure — Exposure Compensation in Tricky Situations
 
-**What it is:** Color temperature describes how "warm" (orange/amber) or "cool" (blue/cyan) a light source or image feels, measured in Kelvin. Warm vs cool is the deliberate contrast between these two ends of the spectrum to create mood and depth.
+**What it is:** Exposure compensation is the dial that tells your camera's auto-exposure system to deliberately over- or under-expose from what it thinks is "correct." You're overriding the meter, not fighting it manually.
 
-**Why it matters:** Warm tones feel intimate, nostalgic, and inviting; cool tones feel calm, distant, or clinical. Juxtaposing them adds dimension and emotional tension—a warm face against a cool blue street instantly reads as cinematic.
+**Why it matters:** Camera meters are fooled by extremes—bright skies, white shirts, dark alleys—and compensation lets you protect highlights or lift shadows in one twist instead of fiddling with shutter/aperture/ISO.
 
 **How to apply it:**
-1. Decide the mood first: warm for cozy/romantic portraits, cool for moody/urban street and landscapes.
-2. Set White Balance manually—don't rely on Auto. Pick a Kelvin value (e.g., 3200K for warm cast, 7000K for cool) rather than "correcting" it away.
-3. Shoot at golden hour for natural warm light, or blue hour for cool; mix a warm subject with a cool background (or vice versa).
-4. Use complementary color contrast: place warm skin against cool shadows/sky.
-5. In video, lock WB across clips so the grade stays consistent.
+1. Set your A7C to Aperture Priority (A) or Shutter Priority (S) so the camera auto-adjusts one variable.
+2. Assign the rear dial or a custom button to Exposure Compensation (it's the +/- dial by default).
+3. Watch the live histogram/EVF—for bright skies, dial down (-1 to -2 EV) to keep highlights; for backlit portraits, dial up (+1 to +1.5 EV) to expose faces.
+4. Use zebras (set to ~100%) to spot blown highlights before you shoot.
+5. Review and adjust in 1/3-stop increments—small moves matter.
 
-**Sony A7C tip:** Assign White Balance to a custom button and use the WB Kelvin preset (not AWB) so you control the cast shot-to-shot; the A7C's S-Cinetone picture profile also renders warm skin tones beautifully for cinematic video.
+**Sony A7C tip:** Enable "Zebra" in the menu (Exposure/Color → Zebra Display) and set your custom dial to Exposure Comp—the A7C's compact body makes the rear dial your fastest tool. For portraits, pair with Eye AF and +0.7 EV when shooting against bright windows.
 
-**Common mistake:** Auto White Balance neutralizing the mood—it cancels the warm/cool look you wanted. Avoid it by setting Kelvin manually and committing to the cast.
+**Common mistake:** Beginners "fix" a dark backlit subject by cranking compensation without checking the histogram—then blow out the background. Watch the histogram, not just the EVF brightness, which auto-adjusts and lies to you.
 
 ### 📚 Learning — Tech
-> `2026-12-04 06:13:45`
+> `2026-12-04 19:38:00`
 
-#### 📚 Today's Concept: Vector Databases and Embeddings
+#### 📚 Today's Concept: Caching Strategies (Cache-aside, Write-through, Write-back)
 
-**What it is:** A vector database stores high-dimensional embeddings (numeric representations of text, images, audio) and enables fast similarity search via nearest-neighbor algorithms like HNSW or IVF. Embeddings are produced by ML models that map semantically similar items to nearby points in vector space.
+**What it is:** Caching strategies define how data flows between your cache and primary store. Cache-aside loads data on demand, write-through writes to both synchronously, and write-back writes to cache first and persists later.
 
-**When to use it:** Use it for semantic search, RAG pipelines, recommendation systems, or deduplication—anywhere "find similar" matters more than exact keyword matches. E.g., a support chatbot retrieving relevant docs by meaning rather than literal terms.
+**When to use it:** Cache-aside for read-heavy workloads with tolerable staleness (product listings). Write-through for consistency-critical reads (user profiles). Write-back for write-heavy, latency-sensitive workloads (counters, session data).
 
 **Example:**
 ```python
-from openai import OpenAI
-client = OpenAI()
-emb = client.embeddings.create(
-    model="text-embedding-3-small",
-    input="How do I reset my password?"
-).data[0].embedding
-
-# Store in Pinecone/pgvector/Qdrant, then:
-results = index.query(vector=emb, top_k=5)
+# Cache-aside
+def get_user(id):
+    user = cache.get(id)
+    if not user:
+        user = db.query(id)
+        cache.set(id, user, ttl=300)
+    return user
 ```
 
-**Gotcha:** Embeddings from different models are incompatible—mixing them silently produces garbage similarity scores. Also, cosine similarity ≠ correctness: high scores can still return irrelevant results if your chunking strategy is poor. Re-embed everything when you change models.
+**Gotcha:** Write-back risks data loss if the cache dies before flushing to the database—don't use it for financial or audit data. Also, write-through doesn't protect against cache failures; a write can succeed in cache but fail in the DB unless you handle both atomically.
 
 ### 🎬 Learning — YouTube
-> `2026-12-04 06:13:51`
+> `2026-12-04 19:38:06`
 
-#### 🎬 今日主題：生活 — Morning Routine / Night Routine 影片公式
-**類別：** 生活
+#### 🎬 今日主題：剪輯 — 字幕設計：字型 / 位置 / 動畫風格
+**類別：** 剪輯
 
-**是什麼：** Morning/Night Routine 影片是用固定流程記錄你起床後或睡前的一系列習慣動作，透過剪輯節奏與畫面氛圍讓觀眾感受你的生活風格。核心不是「記錄流水帳」，而是用日常儀式感建立個人品牌辨識度。
+**是什麼：** 字幕設計指字型選擇、畫面位置與進出動畫風格的整體搭配，讓觀眾看得清楚又感受頻道調性。它是影片視覺識別的一部分，不只是把話打上去。
 
-**為什麼重要：** 這類影片拍攝門檻低、可重複產出，且觀眾黏著度高，非常適合剛起步、還沒找到頻道定位的創作者用來穩定更新並測試觀眾喜好。
+**為什麼重要：** 多數人靜音滑手機，字幕決定觀眾是否留下；一致的設計能讓初學者快速建立專業感與記憶點。
 
 **怎麼做：**
-1. 選 5–7 個固定動作（起床、泡咖啡、保養、整理裝備等），每個動作拍 2–3 個鏡位。
-2. 用 A7C 拍空鏡與特寫（手部動作、光影），補足節奏感。
-3. 用 AI 剪輯工具（如 CapCut 自動剪輯、Descript）先粗剪，再手動調節奏。
-4. 配一段 Lo-fi 音樂，讓畫面跟著節拍切換。
-5. 結尾加一句你的生活主張或當日計畫，強化人設。
+1. 字型選 1 款黑體（如思源黑體）為主，標題可搭 1 款手寫或襯線，全頻道固定。
+2. 位置置中偏下、避開人物臉部與 YouTube 介面遮擋區。
+3. 動畫用「淡入淡出」或「上滑 0.2 秒」即可，別用花俏彈跳。
+4. 字級至少 48pt、加半透明底框提升可讀性。
+5. 用 AI 工具（如 CapCut 自動字幕、Submagic）生成後人工校對時間軸。
 
-**新手常犯的錯：** 拍太長、什麼都留。Routine 影片魅力在「精選感」，每個動作留 2–4 秒即可，寧短勿長。
+**新手常犯的錯：** 每支片換字型與顏色，導致頻道無識別。解法：先做一份「字幕樣式預設」存進剪輯軟體，之後一鍵套用。
 
-**延伸 idea：** 「攝影師的 Morning Routine：出門前 30 分鐘如何準備器材與構圖靈感」——結合攝影專業與日常，直接展現你的 A7C 使用習慣。
+**延伸 idea：** 拍一支「我的 A7C 旅行隨拍一週」Vlog，全程用同一套字幕樣式，順便實測 AI 字幕準確度並分享心得。
